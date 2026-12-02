@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StudentuZurnalas/StudentuZurnalas.vcxproj" />
+  <Project Path="StudentuZurnalasInstaller/StudentuZurnalasInstaller.vdproj" Type="Installer" />
+</Solution>
